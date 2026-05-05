@@ -64,7 +64,7 @@ class Usuario
     }
 }
 
-// Usuario con privilegios
+
 class UsuarioPrivilegiado : Usuario
 {
     private string nivelAcceso;
@@ -83,7 +83,7 @@ class UsuarioPrivilegiado : Usuario
     }
 }
 
-// Usuario básico
+
 class UsuarioBasico : Usuario
 {
     private string estado;
